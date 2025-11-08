@@ -81,8 +81,6 @@ export async function POST(request: NextRequest) {
     // 3. Prepare Exotel API Call
     // You'll need your Exotel Account SID, API Key/Token from Exotel dashboard
     const EXOTEL_CALLER_ID = process.env.EXOTEL_CALLER_ID!; // Your verified Exotel number
-
-    // Log environment variables (masking sensitive parts)
     console.log(`Exotel Config: Account SID: ${EXOTEL_ACCOUNT_SID}, Caller ID: ${EXOTEL_CALLER_ID}`);
     console.log(`Exotel API Key (first 5 chars): ${EXOTEL_API_KEY.substring(0, 5)}...`);
     console.log(`Exotel API Token (first 5 chars): ${EXOTEL_API_TOKEN.substring(0, 5)}...`);
